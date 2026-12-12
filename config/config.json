@@ -1,0 +1,16 @@
+{
+  "build": "ym2d-33a720",
+  "stack": [
+    "typescript",
+    "java",
+    "php"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 898,
+  "rev": "8p6w-ecca"
+}
+# pkk835
