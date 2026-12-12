@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ModMenuApexLegends": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "nua3-17d2"
+}
+# tuxbas
