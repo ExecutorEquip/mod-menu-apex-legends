@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "build"
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "rev": "f83t-4ec0"
+}
+# sjetrk
